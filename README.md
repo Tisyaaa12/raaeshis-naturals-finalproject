@@ -2,6 +2,8 @@
 
 A student project: a static website for Raaeshi's Naturals (Ashok Vihar, Delhi). Plain HTML, CSS and JavaScript, no build step.
 
+Final Website: https://tisyaaa12.github.io/raaeshis-naturals-finalproject/
+
 ## Features
 
 - Product grid with search, sorting, category filters and favourites (the heart on each card)
